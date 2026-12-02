@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #id1{
+            background-color: red;
+            border: 2px solid green;
+            height: 100px;
+            width: 300px;
+            position:static;
+            /* static does not consider left or right*/
+            left: 120px;
+        }
+        #id2{ background-color: red;
+            border: 2px solid green;
+            height: 100px;
+            width: 300px;
+            right: 0px;
+            bottom: 0px;
+           /* position: relative;
+            left: 120px;*/
+
+        }
+    </style>
+</head>
+<body>
+    <div id="id1">box 1</div>
+    <div id="id2">box 2</div>
+
+</body>
+</html>

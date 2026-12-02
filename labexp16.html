@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pseudo Classes and Elements</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f5fa;
+            text-align: center;
+            padding: 30px;
+        }
+
+        h1 {
+            color: #173b70;
+        }
+
+        /* Pseudo-element */
+        h1::before {
+            content: "★ ";
+            color: orange;
+        }
+
+        h1::after {
+            content: " ★";
+            color: orange;
+        }
+
+        /* Pseudo-class */
+        button:hover {
+            background-color: green;
+            color: white;
+        }
+
+        button {
+            padding: 12px 25px;
+            border: none;
+            background-color: #24569b;
+            color: white;
+            cursor: pointer;
+        }
+
+        a:visited {
+            color: purple;
+        }
+
+        input:focus {
+            background-color: lightyellow;
+            border: 2px solid blue;
+        }
+
+        li:first-child {
+            color: red;
+        }
+
+        li:last-child {
+            color: green;
+        }
+
+        p::first-letter {
+            font-size: 30px;
+            color: red;
+        }
+
+        p::first-line {
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Pseudo Selectors</h1>
+
+    <h2>Hover Example</h2>
+    <button>Move Mouse Here</button>
+
+    <h2>Link Example</h2>
+    <a href="https://www.google.com">
+        Visit Google
+    </a>
+
+    <h2>Focus Example</h2>
+    <input type="text" placeholder="Enter your name">
+
+    <h2>List Example</h2>
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+    </ul>
+
+    <h2>Text Example</h2>
+    <p>
+        CSS pseudo-elements are used to style
+        specific parts of an element.
+    </p>
+
+</body>
+</html>

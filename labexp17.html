@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Animation Effects</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f5fa;
+            text-align: center;
+            padding: 30px;
+        }
+        h1 {
+            color: #173b70;
+        }
+        .box {
+            width: 120px;
+            height: 120px;
+            background-color: orange;
+            margin: 30px auto;
+            transition: transform 0.5s;
+        }
+        .box:hover {
+            transform: rotate(45deg) scale(1.2);
+        }
+        button {
+            background-color: #24569b;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            cursor: pointer;
+            transition: background-color 0.5s,
+                        transform 0.5s;
+        }
+        button:hover {
+            background-color: green;
+            transform: scale(1.1);
+        }
+        .card {
+            width: 250px;
+            background-color: white;
+            padding: 20px;
+            margin: 30px auto;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px #aaa;
+            animation: move 2s infinite alternate;
+        }
+        @keyframes move {
+            from {
+                transform: translateY(0);
+            }
+
+            to {
+                transform: translateY(-20px);
+            }
+        }
+        img {
+            width: 200px;
+            border-radius: 10px;
+            transition: transform 0.5s;
+        }
+        img:hover {
+            transform: scale(1.2);
+        }
+        .circle {
+            width: 80px;
+            height: 80px;
+            background-color: red;
+            border-radius: 50%;
+            margin: 30px auto;
+            animation: rotate 3s infinite linear;
+        }
+        @keyframes rotate {
+            from {
+                transform: rotate(0deg);
+            }
+
+            to {
+                transform: rotate(360deg);
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>CSS Transform and Animation</h1>
+    <h2>1. Transform Example</h2>
+    <div class="box"></div>
+    <h2>2. Transition Example</h2>
+    <button>Hover Over Me</button>
+    <h2>3. Card Animation</h2>
+    <div class="card">
+        <h3>Welcome Student</h3>
+        <p>This card moves up and down.</p>
+    </div>
+    <h2>4. Image Animation</h2>
+    <img src="https://placehold.co/200x150"
+        alt="Sample animated image">
+
+    <h2>5. Rotation Animation</h2>
+    <div class="circle"></div>
+
+</body>
+</html>

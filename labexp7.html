@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Registration Form</title>
+</head>
+
+<body>
+
+    <h1>College Student Registration</h1>
+
+    <form action="" method="post">
+        <label for="name">Full Name:</label>
+        <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="Enter your full name"
+            minlength="3"
+            maxlength="50"
+            pattern="[A-Za-z ]+"
+            required
+        >
+        <br><br>
+        <label for="email">Email:</label>
+        <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="example@email.com"
+            required
+        >
+        <br><br>
+        <label for="phone">Phone Number:</label>
+        <input
+            type="tel"
+            id="phone"
+            name="phone"
+            placeholder="10-digit mobile number"
+            pattern="[0-9]{10}"
+            maxlength="10"
+            required
+        >
+        <br><br>
+        <label for="age">Age:</label>
+        <input
+            type="number"
+            id="age"
+            name="age"
+            min="16"
+            max="60"
+            required
+        >
+        <br><br>
+        <label for="password">Password:</label>
+        <input
+            type="password"
+            id="password"
+            name="password"
+            placeholder="Enter password"
+            minlength="8"
+            maxlength="20"
+            pattern="(?=.*[A-Z])(?=.*[a-z])(?=.*[0-9]).{8,}"
+            title="Password must contain at least 8 characters, one uppercase letter, one lowercase letter, and one number."
+            required
+        >
+        <br><br>
+        <label>Gender:</label><br>
+
+        <input type="radio" id="male" name="gender" value="Male" required>
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" value="Female">
+        <label for="female">Female</label>
+        <input type="radio" id="other" name="gender" value="Other">
+        <label for="other">Other</label>
+        <br><br>
+        <label for="course">Select Course:</label>
+
+        <select id="course" name="course" required>
+            <option value="">-- Select Course --</option>
+            <option value="bca">BCA</option>
+            <option value="bba">BBA</option>
+            <option value="btech">B.Tech</option>
+        </select>
+        <br><br>
+        <label for="dob">Date of Birth:</label>
+        <input
+            type="date"
+            id="dob"
+            name="dob"
+            min="1960-01-01"
+            max="2010-12-31"
+            required
+        >
+        <br><br>
+        <label>Hobbies:</label><br>
+        <input type="checkbox" id="sports" name="hobbies" value="Sports">
+        <label for="sports">Sports</label>
+        <input type="checkbox" id="music" name="hobbies" value="Music">
+        <label for="music">Music</label>
+        <input type="checkbox" id="coding" name="hobbies" value="Coding">
+        <label for="coding">Coding</label>
+        <br><br>
+
+        <label for="address">Address:</label><br>
+        <textarea
+            id="address"
+            name="address"
+            rows="5"
+            cols="40"
+            minlength="10"
+            maxlength="200"
+            placeholder="Enter your complete address"
+            required
+        ></textarea>
+        <br><br>
+        <label for="pincode">PIN Code:</label>
+        <input
+            type="text"
+            id="pincode"
+            name="pincode"
+            pattern="[0-9]{6}"
+            maxlength="6"
+            placeholder="6-digit PIN"
+            required
+        >
+        <br><br>
+        <input
+            type="checkbox"
+            id="terms"
+            name="terms"
+            required
+        >
+        <label for="terms">
+            I agree to the terms and conditions.
+        </label>
+        <br><br>
+        <input type="submit" value="Register">
+        <input type="reset" value="Reset">
+    </form>
+</body>
+</html>
+```
